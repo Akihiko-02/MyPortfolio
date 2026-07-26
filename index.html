@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link 
+      rel="stylesheet" 
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" 
+      crossorigin="anonymous" 
+      referrerpolicy="no-referrer" 
+    />
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">
+            <span>Nanda Shine</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about" data-i18n="nav.about">About</a></li>
+            <li><a href="#education" data-i18n="nav.education">Education</a></li>
+            <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            <!-- Language Selector Added Here -->
+            <li class="lang-selector">
+                <select id="languageSelect">
+                    <option value="en">English</option>
+                    <option value="ja">日本語</option>
+                    <option value="my">မြန်မာ</option>
+                </select>
+            </li>
+        </ul>
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+        <button class="visit-btn" data-i18n="nav.visitGithub">Visit Github</button>
+    </header>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <img src="profile.png" alt="Profile Picture">
+            <div class="info-box">
+                <div class="text">
+                    <h3 data-i18n="about.hi">Hi, I'm</h3>
+                    <h1>Nanda Shine</h1>
+                    <span data-i18n="about.role">Backend Developer</span>
+                </div>
+                <div class="btn-group">
+                    <div class="btn" data-i18n="about.downloadCv">Download CV</div>
+                    <a href="#contact" class="btn" id="contactlink" data-i18n="about.contact">Contact</a>
+                </div>
+                <div class="socials">
+                    <i class="fa-brands fa-github"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="education">
+        <h2 class="section-title" data-i18n="education.title">Education</h2>
+        <div class="education-info">
+            <div class="grid">
+                <div class="grid-card">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>BSc (Computer Science)</span>
+                    <h3 data-i18n="education.dagonUni">Dagon University</h3>
+                    <p data-i18n="education.dagonDesc">
+                        Bachelor of Science in Computer Science. Focused on software development, programming, database systems, and computer technologies.
+                    </p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-language"></i>
+                    <span data-i18n="education.jlptSpan">Japanese Language</span>
+                    <h3>JLPT N2</h3>
+                    <p data-i18n="education.jlptDesc">
+                        Japanese Language Proficiency Test (JLPT) N2 certified, demonstrating advanced Japanese reading and communication skills.
+                    </p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-business-time"></i>
+                    <span>MBA Diploma</span>
+                    <h3 data-i18n="education.mbaTitle">Business Administration</h3>
+                    <p data-i18n="education.mbaDesc">
+                        Studied business management concepts, organizational strategy, and fundamental business administration skills.
+                    </p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-user-graduate"></i>
+                    <span data-i18n="education.mscSpan">MSc (In Progress)</span>
+                    <h3 data-i18n="education.mscTitle">Master's Degree</h3>
+                    <p data-i18n="education.mscDesc">
+                        Currently pursuing a Master's degree, continuing advanced studies and research in the field of computer science.
+                    </p>
+                </div>
+            </div>
+            <img src="profile.png" alt="Profile Picture">
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2 class="section-title" data-i18n="skills.title">Skills</h2>
+        <div class="skills-container">
+            <div class="skill-btn">Java</div>
+            <div class="skill-btn">Spring Boot</div>
+            <div class="skill-btn">Spring Security</div>
+            <div class="skill-btn">JWT</div>
+            <div class="skill-btn">REST API</div>
+            <div class="skill-btn">Hibernate / JPA</div>
+            <div class="skill-btn">MySQL</div>
+            <div class="skill-btn">DBMS</div>
+            <div class="skill-btn">Postman</div>
+            <div class="skill-btn">Git & GitHub</div>
+            <div class="skill-btn">HTML</div>
+            <div class="skill-btn">CSS</div>
+            <div class="skill-btn">JavaScript</div>
+            <div class="skill-btn">React</div>
+            <div class="skill-btn">Python</div>
+            <div class="skill-btn">Japanese (JLPT N2)</div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title" data-i18n="projects.title">Recent Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="catalog.png" alt="Project X">
+                <h3>Catalog System (E-Commerce)</h3>
+                <p>This project is a simple E-Commerce Catalog System developed to practice backend development using Java Spring Boot. It provides RESTful APIs for retrieving product and category information while using a React frontend to display the data.
+
+The primary goal of this project is to strengthen my understanding of Spring Boot architecture, dependency injection, REST API development, database integration, and frontend-backend communication.</p>
+                <div class="btn-group">
+                    <div class="btn live-demo-btn" data-url="https://youtu.be/your-demo-id" data-i18n="projects.liveDemo">Watch Demo</div>
+        <div class="btn github-btn" data-url="https://github.com/Akihiko-02/E-Commerce-Catalog-.git" data-i18n="projects.githubRepo">Github Repo</div>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="project2.jpg" alt="Project Y">
+                <h3>Project Y</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo saepe blanditiis distinctio delectus nam rerum provident eos perspiciatis laboriosam excepturi minima.</p>
+                <div class="btn-group">
+                    <div class="btn" data-i18n="projects.liveDemo">Live Demo</div>
+                    <div class="btn" data-i18n="projects.githubRepo">Github Repo</div>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="project3.jpg" alt="Project Z">
+                <h3>Project Z</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo saepe blanditiis distinctio delectus nam rerum provident eos perspiciatis laboriosam excepturi minima.</p>
+                <div class="btn-group">
+                    <div class="btn" data-i18n="projects.liveDemo">Live Demo</div>
+                    <div class="btn" data-i18n="projects.githubRepo">Github Repo</div>
+                </div>
+            </div>
+        </div>
+        <div class="see-more-container">
+            <a href="https://github.com" target="_blank" class="btn see-more-btn" data-i18n="projects.seeMore">See More Projects</a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="input-box">
+            <h2 class="section-title" data-i18n="contact.title">Contact Me</h2>
+            <div class="input">
+                <input type="text" placeholder="example@email.com">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="btn" data-i18n="contact.submit">Submit</div>
+        </div>
+    </section>
+
+    <footer>
+        <ul>
+            <li><a href="#about" data-i18n="nav.about">About</a></li>
+            <li><a href="#education" data-i18n="nav.education">Education</a></li>
+            <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <p class="copyright" data-i18n="footer.rights">© All Rights Reserved | Nanda Shine</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
