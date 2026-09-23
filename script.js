@@ -38,7 +38,15 @@ const translations = {
         "projects.seeMore": "See More Projects",
         "contact.title": "Contact Me",
         "contact.submit": "Submit",
-        "footer.rights": "© All Rights Reserved | Nanda Shine"
+        "footer.rights": "© All Rights Reserved | Nanda Shine",
+        "projects.catalogTitle": "Catalog System (E-Commerce)",
+"projects.catalogDesc": "This project is a simple E-Commerce Catalog System developed to practice backend development using Java Spring Boot. It provides RESTful APIs for retrieving product and category information while using a React frontend to display the data. The primary goal of this project is to strengthen my understanding of Spring Boot architecture, dependency injection, REST API development, database integration, and frontend-backend communication.",
+
+"projects.userManagementTitle": "User Management System",
+"projects.userManagementDesc": "A full-stack User Management System developed using Java Spring Boot and React, with a strong focus on authentication and security. The system implements Spring Security and JWT-based authentication to protect REST APIs and manage authenticated user sessions. It includes user registration, login, current user authentication, profile management, password changes, and protected API access. The main goal of this project is to strengthen my understanding of Spring Security, JWT authentication, REST API security, JPA, MySQL, and frontend-backend authentication flow.",
+
+"projects.emsTitle": "Employee Management System (EMS)",
+"projects.emsDesc": "A simple Employee Management System developed using Java Spring Boot and React. The system focuses on basic CRUD operations for managing employee information, including creating, viewing, updating, and deleting employees. Spring Data JPA and MySQL are used for database integration, while REST APIs are used for communication between the React frontend and Spring Boot backend. The main goal of this project is to practice full-stack CRUD development and understand frontend-backend integration.",
     },
     ja: {
         "nav.about": "自己紹介",
@@ -68,7 +76,15 @@ const translations = {
         "projects.seeMore": "もっとプロジェクトを見る",
         "contact.title": "お問い合わせ",
         "contact.submit": "送信する",
-        "footer.rights": "© All Rights Reserved | ナンダ・シャイン"
+        "footer.rights": "© All Rights Reserved | ナンダ・シャイン",
+        "projects.catalogTitle": "カタログシステム（E-Commerce）",
+"projects.catalogDesc": "Java Spring Bootを使用したバックエンド開発の練習として作成した、シンプルなE-Commerceカタログシステムです。商品やカテゴリーの情報を取得するREST APIを提供し、Reactフロントエンドでデータを表示します。Spring Bootのアーキテクチャ、依存性注入、REST API開発、データベース連携、フロントエンドとバックエンドの連携について理解を深めることを目的としています。",
+
+"projects.userManagementTitle": "ユーザー管理システム",
+"projects.userManagementDesc": "Java Spring BootとReactを使用して開発したフルスタックのユーザー管理システムです。認証とセキュリティを重視しており、Spring SecurityとJWTベースの認証を実装してREST APIを保護しています。ユーザー登録、ログイン、現在のユーザー情報取得、プロフィール管理、パスワード変更、保護されたAPIへのアクセスなどの機能があります。Spring Security、JWT認証、REST APIセキュリティ、JPA、MySQL、フロントエンドとバックエンドの認証フローについて理解を深めることを目的としています。",
+
+"projects.emsTitle": "従業員管理システム（EMS）",
+"projects.emsDesc": "Java Spring BootとReactを使用して開発したシンプルな従業員管理システムです。従業員情報の登録、表示、更新、削除などの基本的なCRUD操作を実装しています。データベース連携にはSpring Data JPAとMySQLを使用し、ReactフロントエンドとSpring Bootバックエンドの通信にはREST APIを使用しています。フルスタックCRUD開発とフロントエンド・バックエンド連携について理解を深めることを目的としています。",
     },
     my: {
         "nav.about": "ကိုယ်ရေးအကျဥ်း",
@@ -98,7 +114,15 @@ const translations = {
         "projects.seeMore": "ပရောဂျက်များ ထပ်မံကြည့်ရှုရန်",
         "contact.title": "ဆက်သွယ်ရန်",
         "contact.submit": "ပေးပို့မည်",
-        "footer.rights": "© All Rights Reserved | နန္ဒရှိင်း"
+        "footer.rights": "© All Rights Reserved | နန္ဒရှိင်း",
+        "projects.catalogTitle": "Catalog System (E-Commerce)",
+"projects.catalogDesc": "Java Spring Boot ကိုအသုံးပြု၍ Backend Development လေ့ကျင့်ရန် တည်ဆောက်ထားသော ရိုးရှင်းသည့် E-Commerce Catalog System ဖြစ်သည်။ Product နှင့် Category အချက်အလက်များကို ရယူရန် REST API များကို အသုံးပြုထားပြီး React Frontend ဖြင့် Data များကို ပြသထားသည်။ Spring Boot Architecture၊ Dependency Injection၊ REST API Development၊ Database Integration နှင့် Frontend-Backend Communication များကို ပိုမိုနားလည်စေရန် ရည်ရွယ်တည်ဆောက်ထားသည်။",
+
+"projects.userManagementTitle": "User Management System",
+"projects.userManagementDesc": "Java Spring Boot နှင့် React ကိုအသုံးပြု၍ တည်ဆောက်ထားသော Full-stack User Management System ဖြစ်ပြီး Authentication နှင့် Security ကို အဓိကထားတည်ဆောက်ထားသည်။ Spring Security နှင့် JWT-based Authentication ကို အသုံးပြု၍ REST API များကို ကာကွယ်ထားသည်။ User Registration၊ Login၊ Current User Authentication၊ Profile Management၊ Password Change နှင့် Protected API Access စသည့်လုပ်ဆောင်ချက်များ ပါဝင်သည်။ Spring Security၊ JWT Authentication၊ REST API Security၊ JPA၊ MySQL နှင့် Frontend-Backend Authentication Flow များကို ပိုမိုနားလည်စေရန် ရည်ရွယ်တည်ဆောက်ထားသည်။",
+
+"projects.emsTitle": "Employee Management System (EMS)",
+"projects.emsDesc": "Java Spring Boot နှင့် React ကိုအသုံးပြု၍ တည်ဆောက်ထားသော ရိုးရှင်းသည့် Employee Management System ဖြစ်သည်။ Employee အချက်အလက်များကို Create၊ View၊ Update နှင့် Delete ပြုလုပ်နိုင်သည့် အခြေခံ CRUD လုပ်ဆောင်ချက်များကို အဓိကထားတည်ဆောက်ထားသည်။ Database Integration အတွက် Spring Data JPA နှင့် MySQL ကို အသုံးပြုထားပြီး React Frontend နှင့် Spring Boot Backend ဆက်သွယ်ရန် REST API ကို အသုံးပြုထားသည်။ Full-stack CRUD Development နှင့် Frontend-Backend Integration ကို လေ့ကျင့်ရန် ရည်ရွယ်တည်ဆောက်ထားသည်။",
     }
 };
 
