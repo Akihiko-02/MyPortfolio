@@ -46,12 +46,33 @@
                     <span data-i18n="about.role">Backend Developer</span>
                 </div>
                 <div class="btn-group">
-                    <div class="btn" data-i18n="about.downloadCv">Download CV</div>
+                    <div class="cv-dropdown">
+    <div class="btn" id="downloadCvBtn" data-i18n="about.downloadCv">
+        Download CV
+    </div>
+
+    <div class="cv-options" id="cvOptions">
+        <a href="NandaShineCVEnglish.pdf" download>
+            <i class="fa-solid fa-file-pdf"></i>
+            English CV
+        </a>
+
+        <a href="NandaShineCVJapan.pdf" download>
+            <i class="fa-solid fa-file-pdf"></i>
+            Japanese CV
+        </a>
+    </div>
+</div>
                     <a href="#contact" class="btn" id="contactlink" data-i18n="about.contact">Contact</a>
                 </div>
                 <div class="socials">
-                    <i class="fa-brands fa-github"></i>
-                    <i class="fa-brands fa-facebook"></i>
+                        <a href="https://github.com/Akihiko-02" target="_blank">
+        <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a href="https://www.facebook.com/mr.computer.208368" target="_blank">
+        <i class="fa-brands fa-facebook"></i>
+    </a>
                 </div>
             </div>
         </div>
@@ -133,26 +154,26 @@
 
 The primary goal of this project is to strengthen my understanding of Spring Boot architecture, dependency injection, REST API development, database integration, and frontend-backend communication.</p>
                 <div class="btn-group">
-                    <div class="btn live-demo-btn" data-url="https://youtu.be/your-demo-id" data-i18n="projects.liveDemo">Watch Demo</div>
+                    <div class="btn live-demo-btn" data-url="https://www.youtube.com/@VibeVault_2024" data-i18n="projects.liveDemo">Watch Demo</div>
         <div class="btn github-btn" data-url="https://github.com/Akihiko-02/E-Commerce-Catalog-.git" data-i18n="projects.githubRepo">Github Repo</div>
                 </div>
             </div>
             <div class="project-card">
-                <img src="project2.jpg" alt="Project Y">
-                <h3>Project Y</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo saepe blanditiis distinctio delectus nam rerum provident eos perspiciatis laboriosam excepturi minima.</p>
+                <img src="usermanagement.png" alt="Project Y">
+                <h3>User Management System</h3>
+                <p>A full-stack User Management System developed using Java Spring Boot and React, with a strong focus on authentication and security. The system implements Spring Security and JWT-based authentication to protect REST APIs and manage authenticated user sessions. It includes user registration, login, current user authentication, profile management, password changes, and protected API access. The main goal of this project is to strengthen my understanding of Spring Security, JWT authentication, REST API security, JPA, MySQL, and frontend-backend authentication flow.</p>
                 <div class="btn-group">
-                    <div class="btn" data-i18n="projects.liveDemo">Live Demo</div>
-                    <div class="btn" data-i18n="projects.githubRepo">Github Repo</div>
+                    <div class="btn live-demo-btn" data-url="https://www.youtube.com/@VibeVault_2024" data-i18n="projects.liveDemo">Watch Demo</div> 
+                    <div class="btn github-btn" data-url="https://github.com/Akihiko-02/UserManagement.git" data-i18n="projects.githubRepo">Github Repo</div>
                 </div>
             </div>
             <div class="project-card">
-                <img src="project3.jpg" alt="Project Z">
-                <h3>Project Z</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo saepe blanditiis distinctio delectus nam rerum provident eos perspiciatis laboriosam excepturi minima.</p>
+                <img src="ems.png" alt="Project Z">
+                <h3>Employee Management System (EMS)</h3>
+                <p>A simple Employee Management System developed using Java Spring Boot and React. The system focuses on basic CRUD operations for managing employee information, including creating, viewing, updating, and deleting employees. Spring Data JPA and MySQL are used for database integration, while REST APIs are used for communication between the React frontend and Spring Boot backend. The main goal of this project is to practice full-stack CRUD development and understand frontend-backend integration.</p>
                 <div class="btn-group">
-                    <div class="btn" data-i18n="projects.liveDemo">Live Demo</div>
-                    <div class="btn" data-i18n="projects.githubRepo">Github Repo</div>
+                    <div class="btn live-demo-btn" data-url="https://www.youtube.com/@VibeVault_2024" data-i18n="projects.liveDemo">Watch Demo</div> 
+                    <div class="btn github-btn" data-url="https://github.com/Akihiko-02/EmployeeManagementSystem.git" data-i18n="projects.githubRepo">Github Repo</div>
                 </div>
             </div>
         </div>
@@ -161,16 +182,27 @@ The primary goal of this project is to strengthen my understanding of Spring Boo
         </div>
     </section>
 
-    <section id="contact" class="contact">
-        <div class="input-box">
-            <h2 class="section-title" data-i18n="contact.title">Contact Me</h2>
-            <div class="input">
-                <input type="text" placeholder="example@email.com">
-                <i class="fa-solid fa-envelope"></i>
-            </div>
-            <div class="btn" data-i18n="contact.submit">Submit</div>
+
+<section id="contact" class="contact">
+    <div class="input-box">
+        <h2 class="section-title" data-i18n="contact.title">Contact Me</h2>
+
+        <div class="input">
+            <input 
+                type="email" 
+                id="contactEmail"
+                placeholder="example@email.com"
+            >
+            <i class="fa-solid fa-envelope"></i>
         </div>
-    </section>
+
+        <div class="btn" id="contactSubmit" data-i18n="contact.submit">
+            Submit
+        </div>
+    </div>
+</section>
+
+
 
     <footer>
         <ul>

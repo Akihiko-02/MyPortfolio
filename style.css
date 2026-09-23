@@ -184,6 +184,11 @@ section{
     background-color: black;
     color: white;
 }
+.socials a {
+    text-decoration: none;
+    color: inherit;
+}
+
 /*Education*/
 .section-title{
     text-align: center;
@@ -512,4 +517,41 @@ footer ul li a{
         padding:0.6rem 1rem;
         font-size:0.9rem;
     }
+}
+
+.cv-dropdown {
+    position: relative;
+}
+
+.cv-options {
+    display: none;
+    position: absolute;
+    top: 55px;
+    left: 0;
+    min-width: 180px;
+    background: white;
+    border-radius: 10px;
+    padding: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    z-index: 100;
+}
+
+.cv-options.show {
+    display: block;
+}
+
+.cv-options a {
+    display: block;
+    padding: 10px 12px;
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.cv-options a:hover {
+    background: #f1f1f1;
+}
+
+.cv-options i {
+    margin-right: 8px;
 }

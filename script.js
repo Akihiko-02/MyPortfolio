@@ -162,3 +162,44 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+
+//CV download
+
+const downloadCvBtn = document.getElementById("downloadCvBtn");
+const cvOptions = document.getElementById("cvOptions");
+
+downloadCvBtn.addEventListener("click", () => {
+    cvOptions.classList.toggle("show");
+});
+
+document.addEventListener("click", (event) => {
+    if (!event.target.closest(".cv-dropdown")) {
+        cvOptions.classList.remove("show");
+    }
+});
+//contact button
+document.getElementById("contactSubmit").addEventListener("click", function () {
+
+    const email = document.getElementById("contactEmail").value;
+
+    if (email === "") {
+        alert("Please enter your email.");
+        return;
+    }
+
+    const myEmail = "thawn819@gmail.com";
+
+    const subject = "Contact from Portfolio Website";
+
+    const body = `Hello Nanda Shine,
+
+I would like to contact you.
+
+My email: ${email}
+`;
+
+    const gmailUrl =
+        `https://mail.google.com/mail/?view=cm&fs=1&to=${myEmail}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    window.open(gmailUrl, "_blank");
+});
